@@ -47,4 +47,23 @@ class Character {
   String toString() {
     return 'Character(name: $name, status: $status, species: $species)';
   }
+
+  @override
+  bool operator ==(Object other) {
+    if (identical(this, other)) return true;
+
+    return other is Character &&
+        other.name == name &&
+        other.image == image &&
+        other.status == status &&
+        other.species == species;
+  }
+
+  @override
+  int get hashCode {
+    return name.hashCode ^
+        image.hashCode ^
+        status.hashCode ^
+        species.hashCode;
+  }
 }
