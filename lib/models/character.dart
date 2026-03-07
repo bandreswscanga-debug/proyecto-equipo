@@ -3,7 +3,7 @@ class Character {
   final String species;
   final String image;
 
-  Character({
+  const Character({
     required this.name,
     required this.species,
     required this.image,
