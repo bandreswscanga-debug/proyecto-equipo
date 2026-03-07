@@ -1,15 +1,22 @@
 class Character {
   final String name;
-  final String imageUrl;
+  final String image;
   final String status;
   final String species;
-  final String description;
 
   Character({
     required this.name,
-    required this.imageUrl,
+    required this.image,
     required this.status,
     required this.species,
-    required this.description,
   });
+
+  factory Character.fromJson(Map<String, dynamic> json) {
+    return Character(
+      name: json['name'],
+      image: json['image'],
+      status: json['status'],
+      species: json['species'],
+    );
+  }
 }
