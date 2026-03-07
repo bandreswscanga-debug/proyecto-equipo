@@ -19,9 +19,31 @@ class DetailScreen extends StatelessWidget {
         title: Text(character.name),
       ),
 
-      body: const Center(
-        child: Text("Detail Screen"),
+      body: Padding(
+
+  padding: const EdgeInsets.all(20),
+
+  child: Column(
+
+    children: [
+
+      Image.network(character.image),
+
+      const SizedBox(height: 20),
+
+      Text(
+        character.name,
+        style: const TextStyle(
+          fontSize: 26,
+          fontWeight: FontWeight.bold,
+        ),
       ),
+
+    ],
+
+  ),
+
+),
 
     );
 
