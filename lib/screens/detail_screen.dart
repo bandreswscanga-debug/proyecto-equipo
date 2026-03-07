@@ -19,32 +19,36 @@ class DetailScreen extends StatelessWidget {
         title: Text(character.name),
       ),
 
-      body: Padding(
+      body: SingleChildScrollView(
+        child: Padding(
+          padding: const EdgeInsets.all(20),
 
-  padding: const EdgeInsets.all(20),
+          child: Column(
 
-  child: Column(
+            children: [
 
-    children: [
+              Image.network(character.image),
 
-      Image.network(character.image),
+              const SizedBox(height: 20),
 
-      const SizedBox(height: 20),
+              Text(
+                character.name,
+                style: const TextStyle(
+                  fontSize: 26,
+                  fontWeight: FontWeight.bold,
+                ),
+              ),
 
-      Text(
-        character.name,
-        style: const TextStyle(
-          fontSize: 26,
-          fontWeight: FontWeight.bold,
+              const SizedBox(height: 10),
+
+              Text("Status: ${character.status}"),
+              Text("Species: ${character.species}"),
+
+            ],
+
+          ),
         ),
       ),
-      Text("Status: ${character.status}"),
-      Text("Species: ${character.species}"),
-    ],
-
-  ),
-
-),
 
     );
 
