@@ -14,7 +14,7 @@ class CharacterCard extends StatelessWidget {
   Widget build(BuildContext context) {
 
     return Card(
-      // PERSONA 2 — COMMIT 3: mejorar estilo de tarjetas
+
       shape: RoundedRectangleBorder(
         borderRadius: BorderRadius.circular(12),
       ),
@@ -28,6 +28,7 @@ class CharacterCard extends StatelessWidget {
       child: ListTile(
 
         leading: CircleAvatar(
+          radius: 28,
           backgroundImage: NetworkImage(character.image),
         ),
 
