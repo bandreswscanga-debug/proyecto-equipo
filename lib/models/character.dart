@@ -10,25 +10,22 @@ class Character {
     required this.status,
     required this.species,
   });
-}
 
-List<Character> characters = [
-  Character(
-    name: "Rick Sanchez",
-    image: "https://rickandmortyapi.com/api/character/avatar/1.jpeg",
-    status: "Alive",
-    species: "Human",
-  ),
-  Character(
-    name: "Morty Smith",
-    image: "https://rickandmortyapi.com/api/character/avatar/2.jpeg",
-    status: "Alive",
-    species: "Human",
-  ),
-  Character(
-    name: "Summer Smith",
-    image: "https://rickandmortyapi.com/api/character/avatar/3.jpeg",
-    status: "Alive",
-    species: "Human",
-  ),
-];
+  factory Character.fromJson(Map<String, dynamic> json) {
+    return Character(
+      name: json['name'],
+      image: json['image'],
+      status: json['status'],
+      species: json['species'],
+    );
+  }
+
+  Map<String, dynamic> toJson() {
+    return {
+      'name': name,
+      'image': image,
+      'status': status,
+      'species': species,
+    };
+  }
+}
