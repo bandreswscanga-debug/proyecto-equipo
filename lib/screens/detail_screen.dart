@@ -38,7 +38,8 @@ class DetailScreen extends StatelessWidget {
           fontWeight: FontWeight.bold,
         ),
       ),
-
+      Text("Status: ${character.status}"),
+      Text("Species: ${character.species}"),
     ],
 
   ),
