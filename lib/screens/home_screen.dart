@@ -3,17 +3,6 @@ import 'package:flutter/material.dart';
 import '../models/character.dart';
 import '../widgets/character_card.dart';
 
-/**
- * {@template home_screen}
- * A simple screen that displays a list of characters using
- * [CharacterCard] widgets. In a real application this would
- * fetch data from a repository or API and update the list
- * dynamically.
- *
- * The sample data here contains two hard‑coded characters for
- * demonstration. Replace `characters` with your own data source.
- * {@endtemplate}
- */
 class HomeScreen extends StatelessWidget {
   // Example list of characters; replace with real data source as needed.
   final List<Character> characters = const [
@@ -30,6 +19,7 @@ class HomeScreen extends StatelessWidget {
         title: const Text('Characters'),
       ),
       body: ListView.builder(
+        padding: const EdgeInsets.all(10),
         itemCount: characters.length,
         itemBuilder: (context, index) {
           final character = characters[index];
